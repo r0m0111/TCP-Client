@@ -4,3 +4,6 @@ Then create a banner grabber script to find crucial information about what appli
 
 
 <img width="370" height="141" alt="Result" src="https://github.com/user-attachments/assets/d063c642-ca31-44fe-9f5b-bb4510240531" />
+
+
+<img width="764" height="436" alt="Metasploit" src="https://github.com/user-attachments/assets/5a759736-b86c-44d3-bd6b-01d71b874823" />
